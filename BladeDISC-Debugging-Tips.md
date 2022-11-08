@@ -1,5 +1,3 @@
-# BladeDISC Debugging Tips
-
 This document collected some debugging tips that help users to debug the DISC compilation pipeline.
 
 ## PyTorch Users
