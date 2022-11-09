@@ -9,7 +9,7 @@ export TF_CPP_VMODULE=disc_compiler=1
 
 This flag maybe helps you if meeting the following log pattern:
 
-```bash
+```text
 ...
 <unknown>:0: error: TorchBackendToMhloBackendPipeline failed
 <unknown>:0: note: see current operation:
