@@ -31,7 +31,7 @@ You can also find some pattern just like the following content, and check out th
 [DEBUG register_disc_class.cpp:152] disc compile fusionGroup prim::FusionGroup cmd: TF_CPP_VMODULE=disc_compiler=1 /workspace/BladeDISC/pytorch_blade/torch_blade/disc_compiler_main /tmp/140485835044672-89945-1667912380994240/disc.mlir /tmp/140485835044672-89945-1667912380994240/disc.mlir.out > /tmp/140485835044672-89945-1667912380994240/disc.mlir.log 2>&1
 ```
 
-### Debug the TorchBlade Pass Pipeline for Inference API
+### Debug the TorchBlade Pass Pipeline with Python API
 
 ```bash
 export TORCH_BLADE_DEBUG_LOG=true
