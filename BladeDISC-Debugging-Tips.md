@@ -35,6 +35,7 @@ You can also find some pattern just like the following content, and check out th
 
 ```bash
 export TORCH_BLADE_DEBUG_LOG=true
+export TORCH_BLADE_MHLO_DEBUG_LOG=true
 ```
 
 after enabling this flag, TorchBlade would dump the TorchScript graph and disc compilation logs at the `dump_dir` folder in the current working director.
