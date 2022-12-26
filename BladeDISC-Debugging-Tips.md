@@ -40,7 +40,7 @@ export TORCH_BLADE_MHLO_DEBUG_LOG=true
 
 after enabling this flag, TorchBlade would dump the TorchScript graph and disc compilation logs at the `dump_dir` folder in the current working director.
 
-### Debug the precision error of TorchBlade
+### Debug the precision errors of TorchBlade
 If you found accuracy issues, you can first enable the accuracy check with the following env flag:
 ```shell
 export TORCH_BLADE_DEBUG_ENABLE_ERROR_FALLBACK=true
