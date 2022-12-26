@@ -40,6 +40,19 @@ export TORCH_BLADE_MHLO_DEBUG_LOG=true
 
 after enabling this flag, TorchBlade would dump the TorchScript graph and disc compilation logs at the `dump_dir` folder in the current working director.
 
+### Debug the precision error of TorchBlade
+If you found accuracy issues, you can first enable the accuracy check with the following env flag:
+```
+export TORCH_BLADE_DEBUG_ENABLE_ERROR_FALLBACK=true
+```
+The accuracy check fallback will tell you which cluster run into problems.
+
+Then you can use the following env flags to dump and replay the cluster submodules:
+```
+export TORCH_DISC_ENABLE_REPLAY_ON_CLUSTER=true
+export TORCH_BLADE_DEBUG_ENABLE_ERROR_FALLBACK=true
+```
+
 ## TensorFlow Users
 
 TBD
